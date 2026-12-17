@@ -3,7 +3,7 @@
 
 package:
   name: r-measurements
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 09aec202f0d6bf58e3c9efdae6fb73f3b49d5b4f4013b5e9da686aa634973d18
 
 build:
-  number: 3
+  number: 4
   noarch: generic
   rpaths:
     - lib/R/lib/
